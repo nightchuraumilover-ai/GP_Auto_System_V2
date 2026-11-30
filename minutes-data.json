@@ -83,7 +83,7 @@
       "newCast": "11/4　あきほ（バニラ）\n11/6　さえ（バニラ）\n11/9　うゆ（キャスト紹介）\n11/17　ゆいな（HP)\n11/22　みさき（バニラ）\n11/23　みちる（出戻り）",
       "leaveCast": "あきほ（音信普通）\nゆいな（音信不通）\nみちる（体入のみ）",
       "castCount": "在籍37名　病欠（2名）",
-      "fixedShift": "",
+      "fixedShift": "固定シフト　17名\n朝　6名\n昼　7名\n夜　4名",
       "managerReport": "",
       "upcoming": "",
       "proposals": "",
@@ -93,7 +93,7 @@
       "salesNewAction": "",
       "other": "",
       "store": "日本橋",
-      "savedAt": "2026-11-30T12:11:57.464Z"
+      "savedAt": "2026-11-30T12:15:57.078Z"
     }
   },
   "month": 11
