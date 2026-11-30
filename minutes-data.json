@@ -75,6 +75,25 @@
       "other": "待機場、事務所の整理整頓\n集団待機が増えてしまった時の対策として\n小テーブルの予備など",
       "store": "十三",
       "savedAt": "2026-11-30T11:51:40.404Z"
+    },
+    "日本橋": {
+      "datetime": "2026-11-30T21:00",
+      "place": "日本橋",
+      "attendees": "松岡",
+      "newCast": "11/4　あきほ（バニラ）\n11/6　さえ（バニラ）\n11/9　うゆ（キャスト紹介）\n11/17　ゆいな（HP)\n11/22　みさき（バニラ）\n11/23　みちる（出戻り）",
+      "leaveCast": "あきほ（音信普通）\nゆいな（音信不通）\nみちる（体入のみ）",
+      "castCount": "在籍37名　病欠（2名）",
+      "fixedShift": "",
+      "managerReport": "",
+      "upcoming": "",
+      "proposals": "",
+      "salesStrength": "",
+      "salesNewRepeat": "",
+      "salesImprove": "",
+      "salesNewAction": "",
+      "other": "",
+      "store": "日本橋",
+      "savedAt": "2026-11-30T12:11:57.464Z"
     }
   },
   "month": 11
