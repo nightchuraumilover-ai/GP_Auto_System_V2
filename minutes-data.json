@@ -1,4 +1,24 @@
 {
-  "stores": {},
+  "stores": {
+    "和歌山": {
+      "datetime": "",
+      "place": "和歌山",
+      "attendees": "",
+      "newCast": "",
+      "leaveCast": "",
+      "castCount": "",
+      "fixedShift": "",
+      "managerReport": "退店したり、しばらく出勤してないキャストに連絡した結果\n出戻り2名、紹介で1名入店に繋がりました\n\n当欠が多い時には、休みのキャストに連絡して出勤してもらいました",
+      "upcoming": "",
+      "proposals": "",
+      "salesStrength": "",
+      "salesNewRepeat": "新規のお客様は増えていってると思います\nリピートの多いキャストで案内してるのでリピーターも増えていってます\nなので、キャストを休ませないように、退店させないようにしていきたいです",
+      "salesImprove": "",
+      "salesNewAction": "",
+      "other": "",
+      "store": "和歌山",
+      "savedAt": "2026-12-28T11:08:42.915Z"
+    }
+  },
   "month": 1
 }
