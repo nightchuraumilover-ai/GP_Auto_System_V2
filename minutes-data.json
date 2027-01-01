@@ -113,6 +113,25 @@
       "other": "",
       "store": "日本橋",
       "savedAt": "2027-01-01T09:18:15.462Z"
+    },
+    "梅田": {
+      "datetime": "2027-01-01T18:35",
+      "place": "梅田",
+      "attendees": "稲毛",
+      "newCast": "・ふうか（出戻り　週4日　固定）\n・ゆう（バニラ）",
+      "leaveCast": "・ゆう　体験入店のみ　フェラに抵抗あり",
+      "castCount": "",
+      "fixedShift": "",
+      "managerReport": "",
+      "upcoming": "",
+      "proposals": "",
+      "salesStrength": "",
+      "salesNewRepeat": "",
+      "salesImprove": "",
+      "salesNewAction": "",
+      "other": "",
+      "store": "梅田",
+      "savedAt": "2027-01-01T09:36:48.176Z"
     }
   },
   "month": 1
